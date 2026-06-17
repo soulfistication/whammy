@@ -1,0 +1,8 @@
+.DS_Store
+build/
+cmake-build-*/
+.idea/
+.vscode/
+*.user
+*.xcodeproj
+*.xcworkspace
